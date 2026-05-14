@@ -1,0 +1,333 @@
+ls -l
+echo $HOME
+man man
+man pwd
+pwd
+whoami
+ls
+ls -l
+ls -la
+mkdir Clase4
+ls -l
+cd Clase4
+pwd
+cat > archivo1.txt
+ls -l
+cat archivo1.txt
+cat > archivo2.txt
+cat archivo1.txt archivo2.txt > archivo3.txt
+ls -l
+cat > archivo3.txt
+cat archivo3.txt
+cat archivo1.txt archivo2.txt > archivo3.txt
+cat archivo3.txt
+grep Linea2 archivo3.txt
+grep -c Linea2 archivo3.txt
+grep -n Linea2 archivo3.txt
+exit
+cd Clase4
+pwd
+cd -
+pwd
+ssh-keygen -t ed25519
+ls -la
+cd .ssh
+pwd
+ls -l
+cat id_ed25519.pub
+ls -l
+pwd
+cd
+pdw
+pwd
+ls -l
+cd reoigut/
+cd repogit/
+ls -l
+cd repogit/
+cd repogit
+ls -l
+git clone git@github.com:MFG5/vmvagrant_OM.git
+ls
+cd vmvagrant_om
+cd vmvagrant_OM
+ls
+hystory > historial.txt
+history > historial.txt
+ls
+git status
+git add
+git add .
+git status
+git commint -m "commit clase2"
+git commit -m "commit clase2"
+git config --global user.email "octavio.maldone@gmail.com"
+git config --global user.name "MFG5"
+git commit -m "commit clase2"
+git push
+exit
+ls -l
+pwd
+cd Clase4
+ls -l
+grep linea6 archivo 3.txxttt
+grep Linea6 archivo3.txt
+cd ..
+tree
+sudo apt update
+sudo apt install tree
+tree
+ls -l
+pwd
+mkdir clase5
+ls-l
+pwd
+ls -l
+cd clase5
+mkdir practica
+ls -l
+cd practica
+ls -l
+touch practica1.txt
+ls -l
+cp practica1.txt
+cp practica1.txt practica2.txt
+ls -l
+rm practica1.txt
+ls -l
+mv practica2.txt /home/vagrant/Clase4
+ls -l
+cd ...
+cd ..
+cd Clase4
+ls -l
+mv practica2.txt /home/vagrant/clase5
+cd ..
+cd clase5
+ls-l
+ls -l
+rmdir practica/
+ls -l
+mkdir facturas pedidos
+ls -l
+mkdir -p clientes/{facturas,pedidos}
+tree
+mkdir -p {clientes,proveedores}/{facturas,pedidos}
+tree
+mkdir -p contactos/{clientes,proveedores}/{facturas,pedidos}tree
+tree
+mkdir -p Maldone/contactos/{clientes,proveedores}/{facturas,pedidos}
+tree
+mv Maldone Maldone_1
+tree
+mkdir -p Maldone/{mama,papa}/{hijo{1..3},ahijado}
+tree
+mkdir -p Maldone/{{mama,papa}/{hijo{1..3},ahijado}}
+tree
+mkdir -p Maldone_2/{mama,papa}/{hijo{1..3},ahijado}}
+tree
+mkdir -p Maldone_2/{mama/{hijo{1..3},papa/{hijo{1..3},ahijado}}
+tree
+mkdir -p Maldone_2/{mama/{hijo{1..3},papa/{hijo{1..3},ah
+mkdir -p Maldone_2/{mama/{hijo{1..3},papa/{hijo{1..3},ahijado}}
+tree
+rm Maldone
+rm -r Maldone
+tree
+rm .r Maldone_2
+rm -r Maldone_2
+mkdir -p Maldone_2/{mama/{hijo{1..3},papa/{hijo{1..3},ahijado}}
+tree
+rm -r Maldone_2
+mkdir -p Maldone_2/{mama/hijo{1..3},papa/{hijo{1..3},ahijado}}
+tree
+id
+whoami
+cd..
+cd ..
+pwd
+cat /etc/passwrd
+grep -i vagrant /etc/passwd
+cat /etc/passwd
+cat /etc/shadow
+sudo cat /etc/shadow
+sudo grep vagrant /etc/shadow
+cat /etc/groups
+cat /etc/group
+grep vagrant /etc/group
+sudo su
+groupadd Alumnos
+sudo su
+sudo groupadd Alumnos
+cat/etc/group
+cat /etc/group
+sudo useradd -m -s /bin/bash -c "Alumno pepe"  -G Alumnos pepe
+cat /etc/group
+ls -l
+ls -l /home
+sudo passwd pepe 
+sudo cat /etc/shadow
+su - pepe
+pwd
+ls -l
+sudo ls -l /home/pepe
+exit
+cd mkdir repogit
+mkdir repogit
+cd repogit
+git clone git@github.com:MFG5/TP1_AySO_Maldone_Octavio.git
+cd TP1_AySO_Maldone_Octavio/
+pwd
+ls -l
+os-release
+os release
+cat /etc/os-release
+man grep
+grep HOME_URL/etc/os-release
+cd repogit
+cd TP1_AySO_Maldone_Octavio/
+cat /etc/os-release
+grep HOME_URL /etc/os-release
+whoami
+echo "Usuario=%(whoami)" > datos_usuario.txt
+git add .
+git config --global user.email "octavio.maldone@gmail.com
+exit
+quit
+git config --global user.name "MFG5"
+q
+cd repogit
+cd TP1_AySO_Maldone_Octavio/
+echo "Usuario=$(whoami)" > datos_usuario.txt
+git add
+git add .
+git config --global user.email "octavio.maldone@gmail.com"
+git config --global user.name "MFG5"
+git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt
+close
+quit
+cd repogit
+cd TP1_AySO_Maldone_Octavio/
+git commit -m "ADD: agregado 1er ejercicio sobre datos_usuario.txt"
+git status
+git push
+cpuinfo
+grep "model name" /proc/cpuinfo | head -n1 >> datos_usuario.txt
+git add .
+git config -- global user.email "octavio.maldone@gmail.com"
+git config --global user.email "octavio.maldone@gmail.com"
+git config --global user.name "MFG5"
+git commit -m "feat: Añadiendo informacion de CPU"
+git status
+git push
+ls -l
+cat <<EOF>> README.md
+Alumno Octavio Maldone
+Division 114
+Turno Mañana
+EOF
+
+git add README.md datos_usuarios.txt
+git add README.md datos_usuario.txt
+git push
+tree
+mkdir  -p  {dir1/subdir{1..3},dir2/{subdir{1..3},otrodir}} 
+tree
+mkdir  -p  {dir1/subdir{1..3},dir2/{subdir{1..3},otrodir}} 
+mkdir  -p  {material1/unit{1..3},material2/unit{1..3},otrodir}
+tree
+mkdir  -p  {material1/unit{1..3},material2/unit{1..3}}
+tree
+rm -r dir1
+rm -r dir2
+rm -r otrodir
+tree
+git add .
+pwd
+cat > script_dir.sh
+ssh-keygen -t ed25519
+cat $HOME/.ssh/*.pub
+ssh-keygen -t ed25519
+cat %HOME/.ssh/*.pub
+cat $HOME/.ssh/*.pub
+ssh -T -ai ~/.ssh/id_rsa git@github.com
+exit
+git clone https://github.com/MFG5/TP1_AySO_Maldone_Octavio.git
+cd TP1_AySO_Maldone_Octavio/
+pwd
+ls -l
+cat /etc/os-release
+man grep
+grep HOME_URL /etc/os-release
+grep home_url /etc/os-release
+grep grep <parámetro> Home_url /etc/os-release > 
+grep <parámetro> Home_url /etc/os-release > 
+grep https://www.ubuntu.com/ Home_url /etc/os-release > datos_url.txt
+grep https://www.ubuntu.com/ Home_
+grep https://www.ubuntu.com/ HOME_URL /etc/os-release > datos_url.txt
+grep HOME_URL Home_url /etc/os/release > datos_url.txt
+grep HOME_URL Home_url /etc/os/rel
+grep 
+grep Home_url /etc/os-release > datos_url.txt
+man grep
+grep HOME_URL /etc/os-release
+grep HOME_URL Home_url/etc/os-release
+grep -i Home_url/etc/os-release
+ssh-keygen -t ed25519
+cat $HOME/.ssh/*.pub
+ssh-keygen -t ed25519
+cat $HOME/.ssh/*.pub
+cd
+mkdir repogit
+cd repogit
+git clone https://github.com/MFG5/TP1_AySO_Maldone_Octavio.git
+cd TP1_AySO_Maldone_Octavio/
+ls -l
+cat /etc/os-release
+man grep
+grep HOME_URL /etc/os-release
+grep home_url /etc/os-release
+man grep
+grep ! HOME_URL Home_url /etc/os-release
+man grep
+grep -i HOME_URL /etc/os-release
+grep -i HOME_URL /etc/os-release > datos_url.txt
+whoami
+echo "Usuario=$(whoami)" > datos_usuario.txt
+git add .
+git config --global user.email "octavio.maldone@gmail.com"
+git config --global user.name "Maldone_O"
+git commit -m "ADD: Agregando 1er ejercicio sobre datos_usuario.txt"
+git status
+git pus
+git push
+grep "model name" /proc/cpuinfo | head -n1 >> datos_usuario.txt
+git commit -m "feat: Añadiendo información de CPU"
+git status
+git push
+cat <<EOF >> README.md
+Alumno: Octavio Maldone
+División: 114
+Turno: Mañana
+EOF
+
+git add README.md datus_usuario.txt
+git add README.md datos_usuarios.txt
+git commit -m "ADD: Añadiendo Readme y datos de usuario"
+git push
+mkdir -p {material1/uni{1..3}/material2{unit{1..3}}
+tree
+rmdir {material1
+rm {material1
+rmdir -r {material1
+mkdir -p {material1/uni{1..3},material2/uni{1..3}}
+tree
+mkdir script_dir.sh
+rm script_dir.sh
+mkdir script_dir.sh
+git add .
+git commit -m "ADD: Añadiendo script"
+git push
+history -a
+tree
+history -a
