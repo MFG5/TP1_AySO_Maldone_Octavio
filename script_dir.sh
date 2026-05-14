@@ -1,0 +1,4 @@
+pwd
+whoami
+quit
+exit
